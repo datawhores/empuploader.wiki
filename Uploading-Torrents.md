@@ -1,1 +1,31 @@
-cxxccx
+# First Step Prepare
+
+## What is this step for?
+During this step you will enter in all the information that is required for uploads on Empornium
+
+## What do I need
+* --torrent ; Path where torrentfile will save
+* --data ; Path where json will be save
+* --url; personal announce
+* --media;Directory to retrieve files/folders
+
+## Running the Command
+empuploader.py --torrent torrentdir  --data txtdir  --url announceurl --media mymediafolder
+
+## Enter Information
+* Once the program start it will ask you as series of questions
+
+### Title
+* You can press tab here for an auto suggestion. This is the Title that will Appear on the Site
+
+### Tags
+8 Tags are required but you can enter as many as you want, you must seperate them with spaces
+
+### Category
+* Comes with autofill to activate press tab, and a list of categories will appear
+* Alternativey suggestions will appear as you type
+
+### Description
+* Allows for multiline inputs
+* To "enter" or submit you must press esc+enter
+
