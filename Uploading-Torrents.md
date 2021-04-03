@@ -44,3 +44,11 @@ empuploader.py --torrent torrentdir  --data txtdir  --url announceurl --media my
 ## Running the command
 
 empuploader.py  --data txtdir --password mygoodpassword --username itsasecret -upload
+
+## Upload Not Appearing
+
+
+* Program Doesn't error out but upload still doesn't appear on profile?
+* Check your program directory, and look at the file call final.jpg
+* This file will show a picture of the result after click the "submit" button
+* Utilize this to see if you made a mistake for example not including 8 tags, or if your other information is not correct
