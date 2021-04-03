@@ -32,7 +32,7 @@ empuploader.py --torrent torrentdir  --data txtdir  --url announceurl --media my
 # Second Step Upload
 
 ## What is this step for?
-* During this step you will watch as empuploader uploads the torrent to empornium for you. 
+* After the prepare step is ran on a directory of folder. You can utilize this to upload that torrent to emporium
 * If needed you will be ask what to do if dupes are detected
 
 ## What do I need
