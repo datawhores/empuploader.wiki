@@ -41,4 +41,6 @@ empuploader.py --torrent torrentdir  --data txtdir  --url announceurl --media my
 * --username; empornium username
 * --password; empornium password
 
+## Running the command
 
+empuploader.py  --data txtdir --password mygoodpassword --username itsasecret -upload
