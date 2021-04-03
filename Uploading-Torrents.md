@@ -1,7 +1,7 @@
 # First Step Prepare
 
 ## What is this step for?
-During this step you will enter in all the information that is required for uploads on Empornium
+This steps prepares all the information needed for upload. Part of this process means prompted the user for information about the torrent
 
 ## What do I need
 * --torrent ; Path where torrentfile will save
@@ -13,7 +13,7 @@ During this step you will enter in all the information that is required for uplo
 empuploader.py --torrent torrentdir  --data txtdir  --url announceurl --media mymediafolder -prepare
 
 ## Enter Information
-* Once the program start it will ask you as series of questions
+* These are the questions that will be asked
 
 ### Title
 * You can press tab here for an auto suggestion. This is the Title that will Appear on the Site
