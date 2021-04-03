@@ -19,7 +19,7 @@ empuploader.py --torrent torrentdir  --data txtdir  --url announceurl --media my
 * You can press tab here for an auto suggestion. This is the Title that will Appear on the Site
 
 ### Tags
-8 Tags are required but you can enter as many as you want, you must seperate them with spaces
+* 8 Tags are required but you can enter as many as you want, you must seperate them with spaces
 
 ### Category
 * Comes with autofill to activate press tab, and a list of categories will appear
