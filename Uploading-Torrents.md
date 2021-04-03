@@ -10,7 +10,7 @@ During this step you will enter in all the information that is required for uplo
 * --media;Directory to retrieve files/folders
 
 ## Running the Command
-empuploader.py --torrent torrentdir  --data txtdir  --url announceurl --media mymediafolder
+empuploader.py --torrent torrentdir  --data txtdir  --url announceurl --media mymediafolder -prepare
 
 ## Enter Information
 * Once the program start it will ask you as series of questions
@@ -28,4 +28,17 @@ empuploader.py --torrent torrentdir  --data txtdir  --url announceurl --media my
 ### Description
 * Allows for multiline inputs
 * To "enter" or submit you must press esc+enter
+
+# Second Step Upload
+
+## What is this step for?
+* During this step you will watch as empuploader uploads the torrent to empornium for you. 
+* If needed you will be ask what to do if dupes are detected
+
+## What do I need
+* --data ; Path where json are be save
+* --media;Directory to retrieve files/folders
+* --username; empornium username
+* --password; empornium password
+
 
