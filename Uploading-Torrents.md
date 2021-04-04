@@ -3,7 +3,7 @@
 ## What is this step for?
 This steps prepares all the information needed for upload. Part of this process means prompted the user for information about the torrent
 
-## What do I need
+## Required Args
 * --torrent ; Path where torrentfile will save
 * --data ; Path where json will be save
 * --url; personal announce
@@ -35,7 +35,7 @@ empuploader.py --torrent torrentdir  --data txtdir  --url announceurl --media my
 * After the prepare step is ran on a directory of folder. You can utilize this to upload that torrent to emporium
 * If needed you will be ask what to do if dupes are detected
 
-## What do I need
+## Required Args
 * --data ; Path where json are be save
 * --media;Directory to retrieve files/folders
 * --username; empornium username
