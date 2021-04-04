@@ -16,11 +16,11 @@
 * I would find were I want to insert that image in my template and write {images:emp.jpg}
 
 # Running the command
-* Run your preferred command to prepare torrentsd 
+* Run your preferred command to prepare torrents
 * append the images command
 
 Example
-* empuploader.py -prepare --config --images myimagesdir
+* empuploader.py -prepare --config --images myimagesdir --template mytemplate
 
 
 
