@@ -2,6 +2,7 @@
 * You may want to add the information like the runtime or maybe the resolution to your upload descriptions. 
 * To accomplish this we can use a placeholder
 * Read: https://github.com/excludedBittern8/empuploader/wiki/Template:Customizing-Your-Upload for more info on placeholders
+* The benefit is that this information is dynamically generated so we don't have to manually enter it for different torrents
 
 # Information Available
 * If your familiar with media-info on other site the placeholders are similar to what you would see in a torrent description for a movie or TV show
