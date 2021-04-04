@@ -46,10 +46,10 @@
 * 'matrix_coefficients': 'BT.709',
 * 'other_duration': 614514, 
 * 'other_width': 1280, 
-* 'other_height': 720}
+* 'other_height': 720
 
 ## Audio
-{'track_type': 'Audio', 
+* 'track_type': 'Audio', 
 * 'track_id': '1', 
 * 'format': 'AAC', 
 * 'format_info': 'Advanced Audio Codec', 
@@ -69,9 +69,21 @@
 *  title': 'Core Media Audio', 
 * 'language': 'English', 
 * 'encoded_date': 'UTC 2014-12-22 16:00:54', 
-* 'tagged_date': 'UTC 2014-12-22 16:04:44'}
+* 'tagged_date': 'UTC 2014-12-22 16:04:44'
 
+## Format of Placeholder
+* Lets say we wanted to upload the torrent above the audio codec is AAC
+* We want to put hte audio codec into are torrent descriptions. 
+* We could hardcode  that into the template, but we have hundreds of torrents to upload. 
+* A Better way would be to use a placeholder, and have the program dynamically generate that information
+* The line with that information is 'format': 'AAC',  within the audio section
+* Syntax for the placeholder  would be {audio.format}
+* audio tells the program we are looking for audio information. Then format tells us what audio information we are looking for 
 
+## Template
+*  Continuing the above example, we can find a place were we want the audio codec in are torrent descriptions
+* Put the correct format the example we had appove was {audio.format}
+* Then the audio format we be put there when we run prepare, based on the file or directory we selected
 
 
 
