@@ -1,5 +1,5 @@
 # What is this for
-* You may want to add custom images to your upload. Images for actors, or maybe a studio image. 
+* You may want to add custom images to your upload. Images for actors, or maybe a studio image to your upload descriptions. 
 * To accomplish this we can use a placeholder
 * Read: https://github.com/excludedBittern8/empuploader/wiki/Template:Customizing-Your-Upload for more info on placeholders
 
