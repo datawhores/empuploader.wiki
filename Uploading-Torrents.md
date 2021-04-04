@@ -6,11 +6,11 @@ This steps prepares all the information needed for upload. Part of this process 
 ## Required Args
 * --torrent ; Path where torrentfile will save
 * --data ; Path where json will be save
-* --url; personal announce
+* --trackerurl; personal announce
 * --media;Directory to retrieve files/folders
 
 ## Running the Command
-empuploader.py --torrent torrentdir  --data txtdir  --url announceurl --media mymediafolder -prepare
+empuploader.py --torrent torrentdir  --data txtdir  --trackerurl announceurl --media mymediafolder -prepare
 
 ## Enter Information
 * These are the questions that will be asked
