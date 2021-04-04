@@ -15,7 +15,7 @@
 * For example I have an image named /imagdir/emp.jpg
 * I would find were I want to insert that image in my template and write {images:emp.jpg}
 
-#Running the command
+# Running the command
 * Run your preferred command to prepare torrentsd 
 * append the images command
 
