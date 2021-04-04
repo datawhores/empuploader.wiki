@@ -3,7 +3,7 @@
 * To accomplish this we can use a placeholder
 * Read: https://github.com/excludedBittern8/empuploader/wiki/Template:Customizing-Your-Upload for more info on placeholders
 
-#Naming Images 
+# Naming Images in your Directory 
 * Please Give all your images a unique name
 * Any Nesting of Folders is Allowed
 * Image Names must be unique regardless of were in the folder they are
