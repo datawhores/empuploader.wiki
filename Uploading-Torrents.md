@@ -5,7 +5,7 @@ This steps prepares all the information needed for upload. Part of this process 
 
 ## Required Args
 * --torrent ; Path where torrentfile will save
-* --data ; Path where json will be save
+* --data ; Path where yaml will be save
 * --trackerurl; personal announce
 * --media;Directory to retrieve files/folders
 
@@ -19,14 +19,14 @@ empuploader.py --torrent torrentdir  --data txtdir  --trackerurl announceurl --m
 * You can press tab here for an auto suggestion. This is the Title that will Appear on the Site
 
 ### Tags
-* 8 Tags are required but you can enter as many as you want, you must seperate them with spaces
+* 8 Tags are required but you can enter as many as you want, you must separate them with spaces
 
 ### Category
-* Comes with autofill to activate press tab, and a list of categories will appear
-* Alternativey suggestions will appear as you type
+* Comes with auto-fill to activate press tab, and a list of categories will appear
+* Alternatively suggestions will appear as you type
 
 ### Description
-* Allows for multiline inputs
+* Allows for multi-line inputs
 * To "enter" or submit you must press esc+enter
 
 # Second Step Upload
@@ -36,10 +36,10 @@ empuploader.py --torrent torrentdir  --data txtdir  --trackerurl announceurl --m
 * If needed you will be ask what to do if dupes are detected
 
 ## Required Args
-* --data ; Path where json are be save
+* --data ; Path where yaml are  saved
 * --media;Directory to retrieve files/folders
-* --username; empornium username
-* --password; empornium password
+* --cookie; a cookie file in json form
+
 
 ## Running the command
 
