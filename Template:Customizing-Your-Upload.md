@@ -12,7 +12,7 @@ This is still be worked on
 ### Adding place holders
 > - Before the template can be used succefully used you will need to put in the placeholders {cover} {title} {thumbs} {tags} {desc} are the main ones
 > - See below in other sections for more advanced ones
-> - Note: placeholders include the brackets on the left and right side. They are also case sensitive all lower case
+> - Note: placeholders include the brackets on the left and right side. They are also case insensitive
 > - Each of these can be put in the template as many or as little times as you want. 
 > - So for example if a template has a spot where maybe it says *** screens *** you could replace it so it says {images}
 > - When the program uploads your torrent it will use your template to generate the description
