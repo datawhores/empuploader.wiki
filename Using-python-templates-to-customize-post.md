@@ -7,10 +7,10 @@ See template strings: https://docs.python.org/3/library/string.html
 
 ## Static image
 ### Example 
-`staticimg:`
-  `887193ac:`
-    `link: https://fapping.empornium.sx/images/2023/01/22/sexyhlGR.jpg`
-    `original: /root/Tools/Images/sexy.jpg`
+`staticimg:
+  887193ac:
+    link: https://fapping.empornium.sx/images/2023/01/22/sexy.png`
+    original: /root/Tools/Images/sexy.jpg`
  
 key value are the direct subkey(s) for static images. In this example that would be 887193ac
 
