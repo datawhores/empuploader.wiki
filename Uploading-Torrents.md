@@ -28,14 +28,14 @@ None
 * --exclude file pattern to pass to dottorrent, note this is limited to file extensio
 
 ## Running the Command
-empuploader.py -output folder prepare --torrent --tracker --media
+empuploader.py --output folder prepare --torrent --tracker --media
 
 2. upload
 # required args
 None
 
 ## Running the Command
-empuploader.py -output folder upload
+empuploader.py --output folder upload
 
 
 
