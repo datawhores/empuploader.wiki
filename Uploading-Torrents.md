@@ -1,53 +1,32 @@
-# First Step Prepare
+# What are the steps
+1. Run prepare mode
+2. Run Upload mode
+Optionally
+3. Run edit mode to edit the config or run preview mode to see an image of upload
 
-## What is this step for?
-This steps prepares all the information needed for upload. Part of this process means prompted the user for information about the torrent
 
+1. prepare 
 ## Required Args
+### global
+Note: These args must appear before the word "prepare"
+- output directory where yml should/are output
+
+## Mode specific args
 * --torrent ; Path where torrentfile will save
-* --data ; Path where yaml will be save
-* --trackerurl; personal announce
+* --tracker; personal announce
 * --media;Directory to retrieve files/folders
 
 ## Running the Command
-empuploader.py --torrent torrentdir  --data txtdir  --trackerurl announceurl --media mymediafolder -prepare
+empuploader.py -output folder prepare --torrent --tracker --media
 
-## Enter Information
-* These are the questions that will be asked
+2. upload
+#required args
+None
 
-### Title
-* You can press tab here for an auto suggestion. This is the Title that will Appear on the Site
-
-### Tags
-* 8 Tags are required but you can enter as many as you want, you must separate them with spaces
-
-### Category
-* Comes with auto-fill to activate press tab, and a list of categories will appear
-* Alternatively suggestions will appear as you type
-
-### Description
-* Allows for multi-line inputs
-* To "enter" or submit you must press esc+enter
-
-# Second Step Upload
-
-## What is this step for?
-* After the prepare step is ran on a directory of folder. You can utilize this to upload that torrent to emporium
-* If needed you will be ask what to do if dupes are detected
-
-## Required Args
-* --data ; Path where yaml are  saved
-* --media;Directory to retrieve files/folders
-* --cookie; a cookie file in json form
+empuploader.py -output folder upload
 
 
-## Running the command
 
-empuploader.py  --data txtdir --password mygoodpassword --username itsasecret -upload
 
-## Upload Not Appearing
 
-* Program Doesn't error out but upload still doesn't appear on profile? 
-* Check your program directory, and look at the file call final.jpg
-* This file will show a picture of the result after click the "submit" button
-* Utilize this to see if you made a mistake for example not including 8 tags, or if your other information is not correct
+
