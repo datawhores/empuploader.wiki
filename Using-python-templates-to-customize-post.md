@@ -5,14 +5,26 @@ See template strings: https://docs.python.org/3/library/string.html
 
 # Keys
 
+
 ## Static image
-### Example 
-`staticimg:
+### getting keys
+```staticimg:
   887193ac:
     link: https://fapping.empornium.sx/images/2023/01/22/sexy.png
-    original: /root/Tools/Images/sexy.jpg`
- 
+    original: /root/Tools/Images/sexy.jpg
+```
+
 key value are the direct subkey(s) for static images. In this example that would be 887193ac
+
+### Example
+
+```
+This is an example test I have an image at ${887193ac}
+
+```
+
+outputs
+
 
 
 
@@ -30,14 +42,17 @@ key=audio_track_type
 
 ### in template string
 
-`this is an example string`
-`the audio is type:${audio_track_type}"`
+```
+this is an example string
+the audio is type:${audio_track_type}
+```
 
-outputs
+**outputs**
 
-`this is an example string`
-`the audio is type:Audio`
-
+```
+this is an example string
+the audio is type:Audio
+```
 
 
 
@@ -50,13 +65,17 @@ format_info': 'Advanced Video Codec',
 key=video_format_info
 
 ### in template string
+```
+this is an example string
+the format of the video is format:${video_format_info} 
+```
 
-`this is an example string`
-`the format of the video is format:${video_format_info} `
-outputs 
+**outputs **
 
-`this is an example string`
-`the format of the video is format:Advanced Video Codec" `
+```
+this is an example string
+the format of the video is format:Advanced Video Codec
+```
 
 
 
