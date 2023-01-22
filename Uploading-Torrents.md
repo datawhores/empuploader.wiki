@@ -5,7 +5,7 @@ Optionally
 3. Run edit mode to edit the config or run preview mode to see an image of upload
 
 
-#Prepare Mode
+# Prepare Mode
 ## Required Args
 ### global Args
 Note: These args must appear before the word "prepare"
@@ -20,7 +20,7 @@ Note: These args must appear before the word "prepare"
 ### global Args
 None
 
-##prepare mode Args
+## prepare mode Args
 * --batch Seperate a folder into seperate entries for upload"
 * --picdir folder to store thumbnails, default is to store in tempory folder
 * --cover use a preset image for cover rather then generating a gif
