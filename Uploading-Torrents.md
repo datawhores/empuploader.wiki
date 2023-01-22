@@ -11,7 +11,7 @@ Optionally
 Note: These args must appear before the word "prepare"
 * --output directory where yml should/are output
 
-## Mode specific args
+## prepare mode args
 * --torrent ; Path where torrentfile will save
 * --tracker; personal announce
 * --media;Directory to retrieve files/folders
