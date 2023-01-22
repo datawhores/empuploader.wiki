@@ -31,7 +31,19 @@ None
 empuploader.py --output folder prepare --torrent --tracker --media
 
 2. upload
-# required args
+# required Args
+## global Args
+* --output directory where yml should/are output
+* --cookie path to cookie json, required to properly generate a preview
+
+## upload Args
+None
+
+# optional Args
+## global Args
+* --template path to a python template file
+
+## upload Args
 None
 
 ## Running the Command
