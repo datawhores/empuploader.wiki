@@ -51,6 +51,7 @@ If you want to restart a yml configs template string from scratch delete the tem
 
 # Media Keys 
 Note: these keys are from mediainfo
+keys available may differ
 ## Video:
 * 'track_type': 'Video', 
 * 'track_id': '2', '
