@@ -15,3 +15,7 @@ None
 ### Global args
 Note: These args must appear before the word "upload"
 * --template path to a python template file
+
+## Running the Command
+empuploader.py --output folder edit --template mytemplate.txt
+
