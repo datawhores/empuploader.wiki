@@ -30,7 +30,7 @@ None
 ## Running the Command
 empuploader.py --output folder prepare --torrent --tracker --media
 
-# upload
+# Upload Mode
 ## required Args
 ### global Args
 * --output directory where yml should/are output
