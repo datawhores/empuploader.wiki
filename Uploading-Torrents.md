@@ -9,7 +9,7 @@ Optionally
 ## Required Args
 ### global
 Note: These args must appear before the word "prepare"
-- output directory where yml should/are output
+* --output directory where yml should/are output
 
 ## Mode specific args
 * --torrent ; Path where torrentfile will save
