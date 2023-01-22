@@ -1,5 +1,2 @@
-# Update
-> - Updating the json requires some understanding on how python strings work. 
-> - Json can not intrepret regular line breaks, so it uses the python syntax of \n for line breaks
-> - If you not using templates then this mode is not needed
-> 
+* Delete the current template string
+* You can run edit mode again to create a edit template string or just generate one in upload mode
