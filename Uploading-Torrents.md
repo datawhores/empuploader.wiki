@@ -5,9 +5,9 @@ Optionally
 3. Run edit mode to edit the config or run preview mode to see an image of upload
 
 
-1. prepare 
+#Prepare Mode
 ## Required Args
-### global
+### Global Args
 Note: These args must appear before the word "prepare"
 * --output directory where yml should/are output
 
