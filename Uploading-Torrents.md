@@ -31,9 +31,10 @@ None
 empuploader.py -output folder prepare --torrent --tracker --media
 
 2. upload
-#required args
+# required args
 None
 
+## Running the Command
 empuploader.py -output folder upload
 
 
