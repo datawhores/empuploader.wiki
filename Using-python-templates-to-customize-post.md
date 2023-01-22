@@ -30,7 +30,7 @@ key=audio_track_type
 
 ### in template string
 
-`"this is an example string`
+`this is an example string`
 `the audio is type:${audio_track_type}"`
 
 outputs
