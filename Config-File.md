@@ -5,6 +5,6 @@
 * Example config is provided in repo
 https://github.com/excludedBittern8/empuploader/blob/master/config/empupload.conf.example
 
-## running empuploader with a config
+## Running empuploader with a config
 empuploader.py --config myconfigfile prepare {premode args here}
 
