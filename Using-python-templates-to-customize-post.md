@@ -5,6 +5,21 @@ See template strings: https://docs.python.org/3/library/string.html
 
 # Keys
 
+## Static image
+### Example 
+`staticimg:`
+  `887193ac:`
+    `link: https://fapping.empornium.sx/images/2023/01/22/sexyhlGR.jpg`
+    `original: /root/Tools/Images/sexy.jpg`
+ 
+key value are the direct subkey(s) for static images. In this example that would be 887193ac
+
+
+
+
+
+
+
 ## Audio
 See the media keys section for examples of some keys that could be available
 the format of an audio key is audio_key
@@ -15,8 +30,14 @@ key=audio_track_type
 
 ### in template string
 
-"this is an example string
-the audio is type:${audio_track_type}"
+`"this is an example string`
+`the audio is type:${audio_track_type}"`
+
+outputs
+
+`"this is an example string`
+`the audio is type:Audio`
+
 
 
 
@@ -25,13 +46,17 @@ See the media keys section for examples of some keys that could be available
 the format of an video key is video_key
 
 ### Example
-'track_type': 'Audio' 
-key=audio_format_info
+format_info': 'Advanced Video Codec', 
+key=video_format_info
 
 ### in template string
 
-"this is an example string
-the format of the video is format:${video_format_info}"
+`"this is an example string`
+`the format of the video is format:${video_format_info}" `
+outputs 
+
+`"this is an example string`
+`the format of the video is format:Advanced Video Codec" `
 
 
 
