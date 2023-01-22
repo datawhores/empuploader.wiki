@@ -31,7 +31,7 @@ key=audio_format_info
 ### in template string
 
 "this is an example string
-the format of the video is format:${audio_format_info}"
+the format of the video is format:${video_format_info}"
 
 
 
