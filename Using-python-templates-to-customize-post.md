@@ -35,20 +35,6 @@ the format of the video is format:${video_format_info}"
 
 
 
-
-
-
-
-## 
-
-# Reset current template or post string
-If you want to restart a yml configs template string from scratch delete the template key, and value from the yaml file
-
-
-
-
-
-
 # Media Keys 
 Note: these keys are from mediainfo
 keys available may differ
@@ -115,7 +101,8 @@ keys available may differ
 * 'tagged_date': 'UTC 2014-12-22 16:04:44'
 
 
-
+# Reset current template or post string
+If you want to restart a yml configs template string from scratch delete the template key, and value from the yaml file
 
 
 
