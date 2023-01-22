@@ -39,7 +39,7 @@ This is an example test I have an image at https://fapping.empornium.sx/images/2
 
 
 ## Audio
-See the media keys section for examples of some keys that could be available
+See the example media keys section for examples of some keys that could be available
 the format of an audio key is audio_key
 
 ### Example
@@ -63,7 +63,7 @@ the audio is type:Audio
 
 
 ## Video
-See the media keys section for examples of some keys that could be available
+See the example media keys section for examples of some keys that could be available
 the format of an video key is video_key
 
 ### Example
@@ -85,7 +85,7 @@ the format of the video is format:Advanced Video Codec
 
 
 
-# Media Keys 
+#Example Media Keys 
 Note: these keys are from mediainfo
 keys available may differ
 ## Video:
