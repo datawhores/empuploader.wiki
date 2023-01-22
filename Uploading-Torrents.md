@@ -7,7 +7,7 @@ Optionally
 
 #Prepare Mode
 ## Required Args
-### Global Args
+### global Args
 Note: These args must appear before the word "prepare"
 * --output directory where yml should/are output
 
@@ -15,6 +15,14 @@ Note: These args must appear before the word "prepare"
 * --torrent ; Path where torrentfile will save
 * --tracker; personal announce
 * --media;Directory to retrieve files/folders
+
+## Optional
+### global Args
+* --batch Seperate a folder into seperate entries for upload"
+* --picdir folder to store thumbnails, default is to store in tempory folder
+* --cover use a preset image for cover rather then generating a gif
+* --images folder with static images for injecting into a template
+* --exclude file pattern to pass to dottorrent, note this is limited to file extensio
 
 ## Running the Command
 empuploader.py -output folder prepare --torrent --tracker --media
