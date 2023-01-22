@@ -19,6 +19,7 @@ Note: These args must appear before the word "prepare"
 ## Optional
 ### global Args
 None
+
 ##prepare mode Args
 * --batch Seperate a folder into seperate entries for upload"
 * --picdir folder to store thumbnails, default is to store in tempory folder
