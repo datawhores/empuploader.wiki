@@ -9,7 +9,7 @@ See template strings: https://docs.python.org/3/library/string.html
 ### Example 
 `staticimg:
   887193ac:
-    link: https://fapping.empornium.sx/images/2023/01/22/sexy.png`
+    link: https://fapping.empornium.sx/images/2023/01/22/sexy.png
     original: /root/Tools/Images/sexy.jpg`
  
 key value are the direct subkey(s) for static images. In this example that would be 887193ac
@@ -35,7 +35,7 @@ key=audio_track_type
 
 outputs
 
-`"this is an example string`
+`this is an example string`
 `the audio is type:Audio`
 
 
@@ -51,11 +51,11 @@ key=video_format_info
 
 ### in template string
 
-`"this is an example string`
-`the format of the video is format:${video_format_info}" `
+`this is an example string`
+`the format of the video is format:${video_format_info} `
 outputs 
 
-`"this is an example string`
+`this is an example string`
 `the format of the video is format:Advanced Video Codec" `
 
 
