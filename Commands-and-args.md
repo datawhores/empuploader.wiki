@@ -30,6 +30,7 @@ Template file for creating desc string
 
 ### prepare mode args
 These are for prepare mode only
+
 --media [required]
 ```
 Directory to retrive media files
