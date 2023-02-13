@@ -23,7 +23,7 @@ Example:
 1. Normal Example
 
 ```
-empuploader.py --output folder upload
+empuploader.py --output folder --cookie mycookie upload
 ```
 2. Config File Example
 
