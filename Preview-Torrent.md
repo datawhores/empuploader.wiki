@@ -6,7 +6,7 @@ When complete it will print off the post string, additionally it will also outpu
 To get a cookie file 
 see: https://github.com/excludedBittern8/empuploader/wiki/Cookies
 
-Examples
+Examples:
 
 1. Normal Example
 
