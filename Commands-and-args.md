@@ -11,7 +11,7 @@ Args that appear before the mode, and they apply changes in multiple modes
  ```
 
 
---cookie [required]
+--cookie [required(upload or preview mode only)]
  ```
 cookie File for preview and upload mode
  ```
@@ -22,13 +22,6 @@ cookie File for preview and upload mode
 Template file for creating desc string
  ```
 
-
- --output [optional]
-  ```
-   prepare mode: Path to dir or a yml/yaml terminated path to store text file
-   other modes: full path or dir where a previously created yml or yaml is stored
- ```
- 
  --output [optional]
   ```
    prepare mode: Path to dir or a yml/yaml terminated path to store text file
