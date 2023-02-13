@@ -1,8 +1,8 @@
 # What are the steps
 1. Run prepare mode
-2. Run Upload mode
-Optionally
-3. Run edit mode to edit the config or run preview mode to see a preview image of upload
+2. Optionally Run edit mode to edit the config or run preview mode to see a preview image of upload
+3. Run Upload mode
+
 
 
 # Prepare Mode
