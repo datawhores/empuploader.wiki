@@ -9,18 +9,27 @@ https://github.com/excludedBittern8/empuploader/wiki/commands-and-args
 # Prepare Mode
 Example:
 1. Normal Example
+
+```
 empuploader.py --output folder prepare --torrent mytordir --tracker --media porndir
-
+```
 2. Config File Example
-empuploader.py --config myconfig prepare
 
+```
+empuploader.py --config myconfig prepare
+```
 # Upload Mode
 Example:
 1. Normal Example
-empuploader.py --output folder upload
-2. Config File Example
-empuploader.py--config myconfig upload
 
+```
+empuploader.py --output folder upload
+```
+2. Config File Example
+
+```
+empuploader.py--config myconfig upload
+```
 
 
 
