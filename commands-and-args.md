@@ -1,13 +1,6 @@
-## command/args
-Please read the wiki for example commands and how to run: https://github.com/excludedBittern8/empuploader/wiki
-
-Read the next section for general guidelines
-
-- python3 empuplpader {global-args} [mode] {mode-args}
 
 ### global args
 Args that appear before the mode, and they apply changes in multiple modes
-
 
 
 --config  [optional]
