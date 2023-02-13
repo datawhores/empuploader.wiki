@@ -1,0 +1,21 @@
+You can run edit mode to customize a previous upload config(yml)
+
+additionally you can edit the string that is used for uploading manually, using a template string
+
+# Edit Mode
+
+To get a cookie file 
+see: https://github.com/excludedBittern8/empuploader/wiki/Cookies
+
+Examples
+1. Normal Example
+
+```
+empuploader.py --output folder  --cookie mycookie edit 
+```
+2. Template Example
+```
+empuploader.py --output folder  --cookie mycookie edit --template templatepath
+```
+
+
