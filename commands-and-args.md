@@ -9,7 +9,7 @@ Read the next section for general guidelines
 Args that appear before the mode, and they apply changes in multiple modes
 
 
-`
+
 --config  [optional]
  ```
    path to config file
