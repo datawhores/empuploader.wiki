@@ -11,7 +11,7 @@ Example:
 1. Normal Example
 
 ```
-empuploader.py --output folder prepare --torrent mytordir --tracker http:trackerurl --media porndir
+empuploader.py --output folder prepare --torrent mytordir --tracker http:trackerurl --media porndir prepare
 ```
 2. Config File Example
 
