@@ -19,6 +19,9 @@ empuploader.py --output folder prepare --torrent mytordir --tracker http:tracker
 empuploader.py --config myconfig prepare
 ```
 # Upload Mode
+
+To get a cookie file 
+see: https://github.com/excludedBittern8/empuploader/wiki/Cookies
 Example:
 1. Normal Example
 
