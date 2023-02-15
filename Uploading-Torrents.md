@@ -4,9 +4,6 @@
 - Optionally run preview mode to view a preview of upload
 3. Run Upload mode
 
-Below you will find some example of some very basic commands
-
-For more details about commands/args: https://github.com/excludedBittern8/empuploader/wiki/commands-and-args
 
 # Prepare Mode
 Example:
@@ -37,6 +34,8 @@ empuploader.py --output folder --cookie mycookie upload
 empuploader.py--config myconfig upload
 ```
 
+For more details on commands/args
+For more details about commands/args: https://github.com/excludedBittern8/empuploader/wiki/commands-and-args
 
 
 
