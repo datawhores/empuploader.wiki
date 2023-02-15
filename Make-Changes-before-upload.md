@@ -19,3 +19,6 @@ empuploader.py --output folder  --cookie mycookie edit --template templatepath
 ```
 
 
+For more details about commands/args: 
+
+https://github.com/excludedBittern8/empuploader/wiki/commands-and-args
