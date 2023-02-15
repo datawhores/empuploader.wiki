@@ -35,7 +35,8 @@ empuploader.py--config myconfig upload
 ```
 
 For more details on commands/args
-For more details about commands/args: https://github.com/excludedBittern8/empuploader/wiki/commands-and-args
+
+https://github.com/excludedBittern8/empuploader/wiki/commands-and-args
 
 
 
