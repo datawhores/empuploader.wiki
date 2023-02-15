@@ -1,13 +1,26 @@
-There are numerous extensions that can export cookies in a json format. Some Recommendations are below, but it is not required to use those specific ones
+Numerous programs can be used to export cookies
+Whatever program you used make sure that your exporting them in json format
 
-You should be exporting the data as a json
-Their should be "brackets,colons,curlybrackets" as part of the text
-Copy the provided text into a file, and pass that file into the program with the --cookie arg or config file.
 
-### Chrome or Opera,Chromium Browsers 
+# Chrome or Opera,Chromium Browsers 
+## Editthiscookie
 
-* editthiscookie:https://www.editthiscookie.com/blog/
-* Exporting Cookies: Follow the instructions here -> https://www.editthiscookie.com/blog/2014/03/import-export-cookies/
+ https://www.editthiscookie.com/blog/
+
+1. Make sure to change the format to json
+![image](https://user-images.githubusercontent.com/67020411/218928493-fc253c63-3da8-47e9-9cfc-467726586496.png)
+
+2. Export the cookie following these instructions
+ https://www.editthiscookie.com/blog/2014/03/import-export-cookies/
+
+Cookies will be save to clipboard you must copy and paste this string into a text file
+Refer to the location of the file when using --cookie arg
+
+
+
+
+* editthiscookie:
+* Exporting Cookies: Follow the instructions here -> 
 
 
 ### Firefox 
