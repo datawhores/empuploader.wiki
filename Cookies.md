@@ -11,6 +11,7 @@ Whatever program you used make sure that your exporting them in json format
 ![image](https://user-images.githubusercontent.com/67020411/218928493-fc253c63-3da8-47e9-9cfc-467726586496.png)
 
 2. Export the cookie following these instructions
+
  https://www.editthiscookie.com/blog/2014/03/import-export-cookies/
 
 Cookies will be save to clipboard you must copy and paste this string into a text file
