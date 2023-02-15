@@ -1,10 +1,12 @@
 # What are the steps
 1. Run prepare mode
-2. Optionally Run edit mode to edit the config or run preview mode to see a preview image of upload
+- Optionally run edit mode to edit the config
+- Optionally run preview mode to view a preview of upload
 3. Run Upload mode
 
-commands should be structured
-https://github.com/excludedBittern8/empuploader/wiki/commands-and-args
+Below you will find some example of some very basic commands
+
+For more details about commands/args: https://github.com/excludedBittern8/empuploader/wiki/commands-and-args
 
 # Prepare Mode
 Example:
