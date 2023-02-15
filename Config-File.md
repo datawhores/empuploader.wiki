@@ -6,5 +6,5 @@
 https://github.com/excludedBittern8/empuploader/blob/master/config/empupload.conf.example
 
 ## Running empuploader with a config
-empuploader.py --config myconfigfile prepare {premode args here}
+empuploader.py --config myconfigfile {other global args} {mode} {mode args here}
 
