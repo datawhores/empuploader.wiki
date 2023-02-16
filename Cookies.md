@@ -27,6 +27,7 @@ Available for Firefox
 https://addons.mozilla.org/en-US/firefox/addon/cookie-editor/?utm_source=addons.mozilla.org&utm_medium=referral&utm_content=search
 
 1. Export Cookie
+
 ![image](https://user-images.githubusercontent.com/67020411/219370380-f1d56cb9-26b8-47bf-8cb4-2b05db633d5b.png)
 
 Cookies will be save to clipboard you must copy and paste this string into a text file
