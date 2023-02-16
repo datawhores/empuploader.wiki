@@ -20,7 +20,7 @@ Refer to the location of the file when using --cookie arg
 
 
 
-##cookie-editor
+# cookie-editor
 
 Available for Firefox
 
