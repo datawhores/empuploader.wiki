@@ -4,7 +4,7 @@ Whatever program you used make sure that your exporting them in json format
 
 # Editthiscookie
 
-Availible for Chrome,Opera,other chromium based browsers
+### Availible for Chrome,Opera,other chromium based browsers
 
 https://www.editthiscookie.com
 
@@ -22,7 +22,7 @@ Refer to the location of the file when using --cookie arg
 
 # cookie-editor
 
-Available for Firefox
+### Available for Firefox
 
 https://addons.mozilla.org/en-US/firefox/addon/cookie-editor/?utm_source=addons.mozilla.org&utm_medium=referral&utm_content=search
 
