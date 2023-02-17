@@ -15,6 +15,7 @@ https://www.editthiscookie.com
  https://www.editthiscookie.com/blog/2014/03/import-export-cookies/
 
 Cookies will be save to clipboard you must copy and paste this string into a text file
+
 Refer to the location of the file when using --cookie arg
 
 
@@ -31,6 +32,7 @@ https://addons.mozilla.org/en-US/firefox/addon/cookie-editor/?utm_source=addons.
 ![image](https://user-images.githubusercontent.com/67020411/219370380-f1d56cb9-26b8-47bf-8cb4-2b05db633d5b.png)
 
 Cookies will be save to clipboard you must copy and paste this string into a text file
+
 Refer to the location of the file when using --cookie arg
 
 
