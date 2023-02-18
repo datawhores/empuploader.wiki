@@ -1,12 +1,20 @@
 # What are the steps
-1. Run prepare mode
+1. Activate Virtualenv
+2. Run prepare mode
 - Optionally run edit mode to edit the config
 - Optionally run preview mode to view a preview of upload
 3. Run Upload mode
 
 
+# Activate virtualenv
+## Linux
+source env/bin/activate
+
+## Windows
+.\env\Scripts\activate
+
+
 # Prepare Mode
-Example:
 1. Normal Example
 
 ```
