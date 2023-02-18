@@ -7,6 +7,7 @@
 
 
 # Activate virtualenv
+You must be in the empuploader folder
 ## Linux
 source env/bin/activate
 
