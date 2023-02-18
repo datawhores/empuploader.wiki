@@ -4,6 +4,7 @@ additionally you can edit the string that is used for uploading manually, using 
 
 # Activate virtualenv
 Before running edit mode make sure that the virtualenv is active
+You must be in empuploader folder
 ## Linux
 source env/bin/activate
 
