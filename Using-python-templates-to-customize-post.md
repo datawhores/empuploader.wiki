@@ -3,10 +3,15 @@ These are all passed via object
 **General**
 
 title
+
 cover
+
 desc
+
 screens
+
 torrent
+
 input
 
 
@@ -14,14 +19,18 @@ input
 static image dictionary
 
 **Media info**
+
 audio_{key} values
+
 video_{key} values
 
-#Example Media Keys 
+#Example Media Keys
+ 
 Available keys
-Note: these keys are from mediainfo
-keys available may differ
+
+
 ## Video:
+
 * 'track_type': 'Video', 
 * 'track_id': '2', '
 * format': 'AVC', 
@@ -61,6 +70,7 @@ keys available may differ
 * 'other_height': 720
 
 ## Audio
+
 * 'track_type': 'Audio', 
 * 'track_id': '1', 
 * 'format': 'AAC', 
