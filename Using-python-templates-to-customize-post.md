@@ -1,32 +1,36 @@
+Empuploader leverages cheetah for it's template engine
+
+This allows for powerful templates that use python
+Additional variables from empuploader are also available within templates 
+
+As shown below
+
+https://pythonhosted.org/Cheetah/users_guide/language.html#namespace-cascading-and-the-searchlist
+
 These are all passed via object
 
 **General**
-
+```
 title
-
 cover
-
 desc
-
 screens
-
 torrent
-
 input
-
-
-**Additionally**
+```
+```
 static image dictionary
-
+```
 **Media info**
-
+```
 audio_{key} values
 
 video_{key} values
+ ```
 
-#Example Media Keys
- 
-Available keys
+
+
+**Keys for media info**
 
 
 ## Video:
