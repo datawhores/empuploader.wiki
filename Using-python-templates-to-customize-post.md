@@ -1,91 +1,24 @@
-empuploader can use pythons built in template mechanism 
+These are all passed via object
 
-See template strings: https://docs.python.org/3/library/string.html
+**General**
 
-
-# Keys
-
-
-## Static image
-### getting keys
-```staticimg:
-  887193ac:
-    link: https://fapping.empornium.sx/images/2023/01/22/sexy.png
-    original: /root/Tools/Images/sexy.jpg
-```
-
-key value are the direct subkey(s) for static images. In this example that would be 887193ac
-
-### Example
-
-```
-This is an example test I have an image at ${887193ac}
-
-```
-
-outputs
-
-```
-This is an example test I have an image at https://fapping.empornium.sx/images/2023/01/22/sexy.png
-
-```
+title
+cover
+desc
+screens
+torrent
+input
 
 
+**Additionally**
+static image dictionary
 
-
-
-
-
-
-
-## Audio
-See the example media keys section for examples of some keys that could be available
-the format of an audio key is audio_key
-
-### Example
-'track_type': 'Audio' 
-key=audio_track_type
-
-### in template string
-
-```
-this is an example string
-the audio is type:${audio_track_type}
-```
-
-**outputs**
-
-```
-this is an example string
-the audio is type:Audio
-```
-
-
-
-## Video
-See the example media keys section for examples of some keys that could be available
-the format of an video key is video_key
-
-### Example
-format_info': 'Advanced Video Codec', 
-key=video_format_info
-
-### in template string
-```
-this is an example string
-the format of the video is format:${video_format_info} 
-```
-
-**outputs **
-
-```
-this is an example string
-the format of the video is format:Advanced Video Codec
-```
-
-
+**Media info**
+audio_{key} values
+video_{key} values
 
 #Example Media Keys 
+Available keys
 Note: these keys are from mediainfo
 keys available may differ
 ## Video:
