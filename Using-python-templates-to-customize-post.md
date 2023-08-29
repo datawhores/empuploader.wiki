@@ -1,13 +1,29 @@
-Empuploader leverages cheetah for it's template engine
+# Basics
 
-This allows for powerful templates that use python
-Additional variables from empuploader are also available within templates 
+The template system is powered by cheetah. The goal is to convert the input into standard bbcode, and provide dynamic outputs at the simplest placeholders and up to pure python
 
-As shown below
+To take full advantage of the cheetah system one should read the documentation
 
-https://pythonhosted.org/Cheetah/users_guide/language.html#namespace-cascading-and-the-searchlist
+https://cheetahtemplate.org/users_guide
 
-These are all passed via object
+
+# Filling in information
+
+
+A basic use of template is provided via what is called a searchlist
+
+empuploader will generate values based on the files submit, and the additionally it will take information like the description entered by the user
+
+The searchlist then allows for these values to be replaced dynamically in the template
+
+```
+${desc}
+```
+
+Would be an example of a placeholder that will be replaced by the user description
+
+
+# Built-in Placeholders
 
 **General**
 ```
@@ -18,22 +34,27 @@ screens
 torrent
 input
 ```
+
+
+** static image dictionary
+
+static image dictionary reads files recursevely from
 ```
-static image dictionary
+--args input
 ```
+
+The user can then access these images by using the filename without extension
+
 **Media info**
 ```
 audio_{key} values
 
 video_{key} values
  ```
+## Keys for mediainfo
 
 
-
-**Keys for media info**
-
-
-## Video:
+### Video:
 
 * 'track_type': 'Video', 
 * 'track_id': '2', '
@@ -73,9 +94,9 @@ video_{key} values
 * 'other_width': 1280, 
 * 'other_height': 720
 
-## Audio
+### Audio
 
-* 'track_type': 'Audio', 
+* 'tack_type': 'Audio', 
 * 'track_id': '1', 
 * 'format': 'AAC', 
 * 'format_info': 'Advanced Audio Codec', 
@@ -99,7 +120,8 @@ video_{key} values
 
 
 # Reset current template or post string
-If you want to restart a yml configs template string from scratch delete the template key, and value from the yaml file
+
+Just delete the template string from yaml file
 
 
 
